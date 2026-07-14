@@ -1,0 +1,26 @@
+[
+  {
+    "name": "Blue T-Shirt",
+    "price": 29.99,
+    "category": "Clothing",
+    "description": "Comfortable cotton t-shirt for everyday wear.",
+    "stock": 15,
+    "brand": "Nike"
+  },
+  {
+    "name": "Silver Watch",
+    "price": 149.99,
+    "category": "Accessories",
+    "description": "Elegant silver watch designed for everyday use.",
+    "stock": 8,
+    "brand": "Titan"
+  },
+  {
+    "name": "",
+    "price": -20,
+    "category": "Furniture",
+    "description": "Too short",
+    "stock": -2,
+    "brand": "Unknown"
+  }
+]

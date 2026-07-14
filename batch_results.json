@@ -1,0 +1,75 @@
+[
+  {
+    "success": true,
+    "product": "Blue T-Shirt",
+    "listing": {
+      "title": "Nike Blue T-Shirt - Comfortable Cotton Everyday Wear",
+      "description": "Shop the Nike Blue T-Shirt, a comfortable and stylish cotton t-shirt perfect for everyday wear. Made from high-quality materials, this Nike t-shirt offers a soft fit and vibrant blue color, ideal for casual outings or workouts. Available now for $29.99.",
+      "features": [
+        "100% comfortable cotton fabric",
+        "Classic blue color for versatile styling",
+        "Perfect for everyday casual wear",
+        "Durable and breathable material",
+        "Nike brand quality and design"
+      ],
+      "keywords": [
+        "Nike blue t-shirt",
+        "comfortable cotton t-shirt",
+        "everyday casual shirt",
+        "men's/women's blue tee",
+        "stylish cotton shirt"
+      ]
+    }
+  },
+  {
+    "success": true,
+    "product": "Silver Watch",
+    "listing": {
+      "title": "Titan Silver Watch - Elegant Everyday Accessory",
+      "description": "Discover timeless elegance with the Titan Silver Watch, designed for everyday use. This stylish silver watch combines durability and sophistication, making it the perfect accessory for any occasion. Available now at an affordable price of $149.99, with limited stock of only 8 units.",
+      "features": [
+        "Elegant silver finish for a classic look",
+        "Durable design suitable for daily wear",
+        "Comfortable and adjustable strap",
+        "Precise timekeeping mechanism",
+        "Water-resistant for everyday protection"
+      ],
+      "keywords": [
+        "silver watch",
+        "Titan watch",
+        "elegant watch",
+        "everyday watch",
+        "silver accessory",
+        "men's watch",
+        "women's watch",
+        "durable watch"
+      ]
+    }
+  },
+  {
+    "success": false,
+    "product": "",
+    "errors": [
+      {
+        "field": "name",
+        "message": "String should have at least 3 characters"
+      },
+      {
+        "field": "price",
+        "message": "Input should be greater than 0"
+      },
+      {
+        "field": "category",
+        "message": "Value error, Category must be one of ['Clothing', 'Shoes', 'Accessories']"
+      },
+      {
+        "field": "description",
+        "message": "String should have at least 10 characters"
+      },
+      {
+        "field": "stock",
+        "message": "Input should be greater than or equal to 0"
+      }
+    ]
+  }
+]

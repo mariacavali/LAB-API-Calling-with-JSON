@@ -1,0 +1,8 @@
+{
+  "name": "Blue T-Shirt",
+  "price": 29.99,
+  "category": "Clothing",
+  "description": "Comfortable cotton t-shirt for everyday wear.",
+  "stock": 15,
+  "brand": "Nike"
+}
