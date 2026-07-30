@@ -4,20 +4,20 @@
     "product": "Blue T-Shirt",
     "listing": {
       "title": "Nike Blue T-Shirt - Comfortable Cotton Everyday Wear",
-      "description": "Shop the Nike Blue T-Shirt, a comfortable and stylish cotton t-shirt perfect for everyday wear. Made from high-quality materials, this Nike t-shirt offers a soft fit and vibrant blue color, ideal for casual outings or workouts. Available now for $29.99.",
+      "description": "Shop the Nike Blue T-Shirt, a comfortable cotton t-shirt perfect for everyday wear. This stylish and breathable shirt combines quality and comfort, making it an ideal choice for casual outings or active days. Available now for $29.99 with limited stock of 15 units.",
       "features": [
         "100% comfortable cotton fabric",
-        "Classic blue color for versatile styling",
-        "Perfect for everyday casual wear",
-        "Durable and breathable material",
-        "Nike brand quality and design"
+        "Breathable material for all-day wear",
+        "Classic blue color for versatile style",
+        "Durable and easy to care for",
+        "Available in multiple sizes"
       ],
       "keywords": [
         "Nike blue t-shirt",
-        "comfortable cotton t-shirt",
-        "everyday casual shirt",
-        "men's/women's blue tee",
-        "stylish cotton shirt"
+        "cotton t-shirt",
+        "comfortable casual wear",
+        "everyday t-shirt",
+        "stylish men's/women's tee"
       ]
     }
   },
@@ -25,24 +25,25 @@
     "success": true,
     "product": "Silver Watch",
     "listing": {
-      "title": "Titan Silver Watch - Elegant Everyday Accessory",
-      "description": "Discover timeless elegance with the Titan Silver Watch, designed for everyday use. This stylish silver watch combines durability and sophistication, making it the perfect accessory for any occasion. Available now at an affordable price of $149.99, with limited stock of only 8 units.",
+      "title": "Titan Elegant Silver Watch - Stylish Everyday Accessory",
+      "description": "Discover the timeless elegance of the Titan Silver Watch, designed for everyday use. This sleek and sophisticated accessory combines durability with style, making it the perfect addition to any outfit. Crafted with high-quality materials, the watch offers reliable performance and a polished silver finish that complements both casual and formal wear.",
       "features": [
         "Elegant silver finish for a classic look",
-        "Durable design suitable for daily wear",
+        "Durable construction suitable for daily wear",
         "Comfortable and adjustable strap",
-        "Precise timekeeping mechanism",
-        "Water-resistant for everyday protection"
+        "Precision timekeeping with reliable quartz movement",
+        "Water-resistant design for added protection"
       ],
       "keywords": [
         "silver watch",
         "Titan watch",
         "elegant watch",
         "everyday watch",
-        "silver accessory",
-        "men's watch",
-        "women's watch",
-        "durable watch"
+        "stylish accessories",
+        "men's silver watch",
+        "women's silver watch",
+        "durable watch",
+        "quartz watch"
       ]
     }
   },
